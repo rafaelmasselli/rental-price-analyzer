@@ -2,6 +2,7 @@
   "name": "price-investigation-agent",
   "version": "1.0.0",
   "description": "LangGraph agent for OLX price investigation with SQLite + embeddings",
+  "license": "MIT",
   "type": "module",
   "main": "dist/index.js",
   "scripts": {
